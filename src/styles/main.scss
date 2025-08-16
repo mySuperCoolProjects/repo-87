@@ -1,0 +1,49 @@
+// @import compass
+
+HTML,
+BODY {
+  height: 100%;
+  background: #111;
+  overflow: hidden;
+}
+
+svg {
+  width: 100%;
+  height: 100%;
+}
+
+$time: 1s;
+$step: $time/5;
+
+.stroke {
+  stroke: tomato;
+  animation: $time stroke linear infinite;
+
+  &--2 {
+    animation-delay: -$step * 4;
+  }
+  &--3 {
+    animation-delay: -$step * 3;
+  }
+  &--4 {
+    animation-delay: -$step * 2;
+  }
+  &--5 {
+    animation-delay: -$step;
+  }
+}
+
+@keyframes stroke {
+  20% {
+    stroke: gold;
+  }
+  40% {
+    stroke: yellowgreen;
+  }
+  60% {
+    stroke: lightseagreen;
+  }
+  80% {
+    stroke: teal;
+  }
+}
